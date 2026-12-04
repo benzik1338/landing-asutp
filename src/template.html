@@ -10,9 +10,8 @@ body{margin:0;background:var(--g0);color:var(--tx);font:17px/1.55 'IBM Plex Sans
 h1,h2,h3,p{margin:0}
 a{color:inherit}
 .mono{font-family:'IBM Plex Mono',monospace}
-body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--g0);z-index:30}
 /* nav */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(28,31,36,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--ln);padding:0 max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px))}
+.nav{position:sticky;top:0;z-index:20;background:var(--g0);border-bottom:1px solid var(--ln);padding:env(safe-area-inset-top,0px) max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px))}
 .nav .in{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
 .logo{font-weight:700;font-size:18px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
 .logo i{width:10px;height:10px;border-radius:50%;background:var(--ok)}
@@ -27,6 +26,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .frame{max-width:920px;margin:0 auto;border-left:1px solid var(--ln);border-right:1px solid var(--ln);position:relative}
 .outer{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .blk{padding:clamp(28px,5vw,56px) clamp(18px,4vw,44px);border-bottom:1px solid var(--ln);scroll-margin-top:70px}
+@media(max-width:640px){.nav .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;min-height:0;padding-block:8px 6px}.logo{font-size:17px}.links{grid-column:1/-1;grid-row:2;gap:18px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.links a{font-size:15px;white-space:nowrap;padding:6px 0 2px}.lang a{padding:6px 8px;min-width:34px}.blk{scroll-margin-top:96px}}
 .lbl{font:500 13px 'IBM Plex Mono',monospace;color:var(--warn);margin-bottom:14px;display:block}
 h2{font-size:clamp(28px,3.6vw,38px);line-height:1.08;margin-bottom:20px}
 /* hero */
