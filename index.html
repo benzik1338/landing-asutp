@@ -3,17 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Инженер АСУ ТП: ПЛК, SCADA и диспетчеризация под ключ.">
+<title>Инженер АСУ ТП: ПЛК, SCADA, диспетчеризация под ключ</title>
+<meta name="description" content="Автоматизация технологических процессов под ключ: программирование ПЛК Siemens и ОВЕН, SCADA, шкафы управления, пусконаладка. 12 лет опыта, 40+ объектов.">
+<link rel="canonical" href="https://landing-asutp.vercel.app/">
+<link rel="alternate" hreflang="ru" href="https://landing-asutp.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://landing-asutp.vercel.app/en/">
+<link rel="alternate" hreflang="de" href="https://landing-asutp.vercel.app/de/">
+<link rel="alternate" hreflang="x-default" href="https://landing-asutp.vercel.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://landing-asutp.vercel.app/">
+<meta property="og:title" content="Инженер АСУ ТП: ПЛК, SCADA, диспетчеризация под ключ">
+<meta property="og:description" content="Автоматизация технологических процессов под ключ: программирование ПЛК Siemens и ОВЕН, SCADA, шкафы управления, пусконаладка. 12 лет опыта, 40+ объектов.">
+<meta property="og:image" content="https://landing-asutp.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1f24">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE personal landing, technical, calm
-   IDEA the user's sketch: one centred column between drawn guide lines, like a drawing frame on an HMI screen
-   PICTURE photo slot in the hero + a small mimic diagram per project
-   COLOUR variant 3: graphite #1c1f24, panels #262a31, status green #3ddc84, amber #ffc233
-   TYPE IBM Plex Sans Condensed + Plex Mono for tags and readouts
-   LAYOUT nav across the top with a rule; column ~880px framed by two vertical lines; hero = headline | photo; about; projects stacked; contacts under a rule */
 :root{--g0:#1c1f24;--g1:#262a31;--g2:#323843;--ln:#3a414d;--tx:#e9ecef;--sub:#c4cbd3;--mut:#9aa3ae;--ok:#3ddc84;--warn:#ffc233;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -31,8 +44,9 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .links a{text-decoration:none;color:var(--sub);font-size:16px;padding:6px 0}
 .links a:hover{color:var(--tx)}
 .lang{display:flex;border:1px solid var(--ln);border-radius:6px;overflow:hidden}
-.lang button{font:500 13px 'IBM Plex Mono',monospace;background:none;color:var(--mut);border:0;padding:8px 10px;min-width:40px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--ok);color:#06210f}
+.lang a{font:500 13px 'IBM Plex Mono',monospace;color:var(--mut);text-decoration:none;padding:8px 10px;min-width:40px;text-align:center}
+.lang a:hover{color:var(--tx)}
+.lang a[aria-current=page]{background:var(--ok);color:#06210f}
 /* frame column */
 .frame{max-width:920px;margin:0 auto;border-left:1px solid var(--ln);border-right:1px solid var(--ln);position:relative}
 .outer{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -80,50 +94,47 @@ h1{font-size:clamp(36px,5.2vw,54px);line-height:1.04;letter-spacing:-.01em}
 .foot{padding:22px clamp(18px,4vw,44px);font-size:13px;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<title>Инженер АСУ ТП · ПЛК, SCADA, диспетчеризация</title>
 </head>
 <body>
 
 <header class="nav"><div class="in">
-  <a class="logo" href="#top"><i></i><span data-t="name">Иван Петров</span></a>
+  <a class="logo" href="#top"><i></i><span>Иван Петров</span></a>
   <nav class="links">
-    <a href="#about" data-t="nAbout">Обо мне</a>
-    <a href="#projects" data-t="nProjects">Мои проекты</a>
-    <a href="#contacts" data-t="nContacts">Контакты</a>
+    <a href="#about">Обо мне</a>
+    <a href="#projects">Мои проекты</a>
+    <a href="#contacts">Контакты</a>
   </nav>
-  <div class="lang" role="group" aria-label="Язык">
-    <button data-l="ru" aria-pressed="true">RU</button><button data-l="en" aria-pressed="false">EN</button><button data-l="de" aria-pressed="false">DE</button>
-  </div>
+  <nav class="lang" aria-label="Язык"><a href="/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></nav>
 </div></header>
 
 <div class="outer"><main class="frame" id="top">
 
   <section class="blk hero">
     <div>
-      <p class="status"><i></i><span data-t="status">Открыт для новых проектов</span></p>
-      <h1 data-t="h1">Автоматизация, которая работает на объекте, а не только в проекте</h1>
-      <p class="lead" data-t="lead">Инженер АСУ ТП. ПЛК, SCADA и диспетчеризация под ключ: от шкафа управления до операторского пульта.</p>
-      <a class="btn" href="#contacts" data-t="cta">Обсудить задачу</a>
+      <p class="status"><i></i><span>Открыт для новых проектов</span></p>
+      <h1>Автоматизация, которая работает на объекте, а не только в проекте</h1>
+      <p class="lead">Инженер АСУ ТП. ПЛК, SCADA и диспетчеризация под ключ: от шкафа управления до операторского пульта.</p>
+      <a class="btn" href="#contacts">Обсудить задачу</a>
     </div>
-    <div class="photo" aria-label="Место для фото">
+    <div class="photo" aria-label="Ваше фото">
       <svg viewBox="0 0 100 100" fill="none" stroke="#9aa3ae" stroke-width="3"><circle cx="50" cy="36" r="18"/><path d="M16 92c4-20 18-30 34-30s30 10 34 30"/></svg>
-      <span data-t="photo">Ваше фото</span>
+      <span>Ваше фото</span>
     </div>
   </section>
 
   <section class="blk" id="about">
-    <span class="lbl" data-t="lAbout">01 · Обо мне</span>
+    <span class="lbl">01 · Обо мне</span>
     <div class="about">
       <div>
-        <h2 data-t="aboutH">12 лет в промышленной автоматизации</h2>
-        <p data-t="about1">Веду проект целиком: техническое задание, подбор оборудования, программирование ПЛК, мнемосхемы SCADA, пусконаладка и обучение персонала.</p>
-        <p data-t="about2">Основные отрасли: тепло- и водоснабжение, насосные станции, пищевые производства.</p>
+        <h2>12 лет в промышленной автоматизации</h2>
+        <p>Веду проект целиком: техническое задание, подбор оборудования, программирование ПЛК, мнемосхемы SCADA, пусконаладка и обучение персонала.</p>
+        <p>Основные отрасли: тепло- и водоснабжение, насосные станции, пищевые производства.</p>
       </div>
       <div style="display:grid;gap:16px;align-content:start">
         <div class="facts">
-          <div class="fact"><b>12</b><span data-t="f1">лет опыта</span></div>
-          <div class="fact"><b>40+</b><span data-t="f2">объектов</span></div>
-          <div class="fact"><b>3500</b><span data-t="f3">сигналов max</span></div>
+          <div class="fact"><b>12</b><span>лет опыта</span></div>
+          <div class="fact"><b>40+</b><span>объектов</span></div>
+          <div class="fact"><b>3500</b><span>сигналов max</span></div>
         </div>
         <ul class="tags"><li>S7-1200/1500</li><li>TIA Portal</li><li>WinCC</li><li>CODESYS</li><li>ОВЕН</li><li>Modbus</li><li>Profinet</li><li>OPC UA</li></ul>
       </div>
@@ -131,54 +142,28 @@ h1{font-size:clamp(36px,5.2vw,54px);line-height:1.04;letter-spacing:-.01em}
   </section>
 
   <section class="blk" id="projects">
-    <span class="lbl" data-t="lProjects">02 · Мои проекты</span>
-    <h2 data-t="projH">Примеры работ</h2>
-    <div class="projects" id="plist"></div>
+    <span class="lbl">02 · Мои проекты</span>
+    <h2>Примеры работ</h2>
+    <div class="projects">
+      <article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="40" y="50" width="70" height="110" rx="8" stroke="#c4cbd3" stroke-width="3" fill="none"/><rect x="130" y="50" width="70" height="110" rx="8" stroke="#c4cbd3" stroke-width="3" fill="none"/><rect x="220" y="50" width="70" height="110" rx="8" stroke="#c4cbd3" stroke-width="3" fill="none"/><path d="M60 130h30M150 130h30M240 130h30" stroke="#ffc233" stroke-width="6"/><path d="M75 160v20h200v-20M290 100h40" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="345" cy="100" r="15" stroke="#c4cbd3" stroke-width="3" fill="none"/><path d="M338 92l14 8-14 8z" fill="#3ddc84"/><text x="40" y="36" fill="#9aa3ae" font-size="14" font-family="IBM Plex Mono">K-1   K-2   K-3</text></svg></div><div class="txt"><span class="tag">PRJ-01 · 2025</span><h3>Котельная 12 МВт</h3><p>Автоматизация трёх котлов и насосной группы, погодозависимое регулирование, удалённая диспетчеризация.</p><ul class="tags"><li>S7-1500</li><li>WinCC</li><li>Modbus TCP</li></ul></div></article>
+      <article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M20 110h70M130 110h60M230 110h60M330 110h50" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="110" cy="110" r="20" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="210" cy="110" r="20" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="310" cy="110" r="20" stroke="#c4cbd3" stroke-width="3" fill="none"/><path d="M101 99l20 11-20 11zM201 99l20 11-20 11z" fill="#3ddc84"/><path d="M301 99l20 11-20 11z" fill="#5b6470"/><rect x="146" y="40" width="118" height="28" rx="4" fill="#262a31" stroke="#ffc233"/><text x="158" y="59" fill="#ffc233" font-size="14" font-family="IBM Plex Mono">FT 412 м³/ч</text></svg></div><div class="txt"><span class="tag">PRJ-02 · 2024</span><h3>Насосная станция водоканала</h3><p>Замена релейной схемы на ПЛК, частотные приводы, каскадное управление насосами, учёт расхода.</p><ul class="tags"><li>ОВЕН ПЛК210</li><li>MasterSCADA</li></ul></div></article>
+      <article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M20 60h360" stroke="#c4cbd3" stroke-width="3" fill="none"/><g stroke="#c4cbd3" stroke-width="3" fill="none"><rect x="60" y="80" width="34" height="80" rx="12"/><rect x="130" y="80" width="34" height="80" rx="12"/><rect x="200" y="80" width="34" height="80" rx="12"/><rect x="270" y="80" width="34" height="80" rx="12"/></g><rect x="273" y="118" width="28" height="39" rx="9" fill="#ffc233"/><rect x="203" y="135" width="28" height="22" rx="9" fill="#ffc233"/><path d="M20 175h360" stroke="#3ddc84" stroke-width="3" stroke-dasharray="10 8"/></svg></div><div class="txt"><span class="tag">PRJ-03 · 2023</span><h3>Линия розлива молока</h3><p>Программа ПЛК для мойки CIP и розлива, рецептуры, журнал партий, отчёты для ОТК.</p><ul class="tags"><li>CODESYS</li><li>OPC UA</li></ul></div></article>
+    </div>
   </section>
 
   <section class="blk" id="contacts">
-    <span class="lbl" data-t="lContacts">03 · Контакты</span>
-    <h2 data-t="contH">Есть задача по автоматизации?</h2>
-    <p style="color:var(--sub)" data-t="contP">Опишите объект, и я отвечу в течение дня со сроками и примерной стоимостью.</p>
+    <span class="lbl">03 · Контакты</span>
+    <h2>Есть задача по автоматизации?</h2>
+    <p style="color:var(--sub)">Опишите объект, и я отвечу в течение дня со сроками и примерной стоимостью.</p>
     <div class="contacts">
-      <div class="ct"><span data-t="cPhone">Телефон</span><p>+7 900 000-00-00</p></div>
-      <div class="ct"><span data-t="cMail">Почта</span><p>ivan.petrov@example.ru</p></div>
+      <div class="ct"><span>Телефон</span><p>+7 900 000-00-00</p></div>
+      <div class="ct"><span>Почта</span><p>ivan.petrov@example.ru</p></div>
       <div class="ct"><span>Telegram</span><p>@ivan_asutp</p></div>
     </div>
   </section>
 
-  <footer class="foot"><span>© 2026 <span data-t="name">Иван Петров</span></span><span data-t="sample">Все данные на странице примерные</span></footer>
+  <footer class="foot"><span>© 2026 <span>Иван Петров</span></span><span>Все данные на странице примерные</span></footer>
 </main></div>
-
-<script>
-{
-const T={
-ru:{name:'Иван Петров',nAbout:'Обо мне',nProjects:'Мои проекты',nContacts:'Контакты',status:'Открыт для новых проектов',h1:'Автоматизация, которая работает на объекте, а не только в проекте',lead:'Инженер АСУ ТП. ПЛК, SCADA и диспетчеризация под ключ: от шкафа управления до операторского пульта.',cta:'Обсудить задачу',photo:'Ваше фото',lAbout:'01 · Обо мне',aboutH:'12 лет в промышленной автоматизации',about1:'Веду проект целиком: техническое задание, подбор оборудования, программирование ПЛК, мнемосхемы SCADA, пусконаладка и обучение персонала.',about2:'Основные отрасли: тепло- и водоснабжение, насосные станции, пищевые производства.',f1:'лет опыта',f2:'объектов',f3:'сигналов max',lProjects:'02 · Мои проекты',projH:'Примеры работ',lContacts:'03 · Контакты',contH:'Есть задача по автоматизации?',contP:'Опишите объект, и я отвечу в течение дня со сроками и примерной стоимостью.',cPhone:'Телефон',cMail:'Почта',sample:'Все данные на странице примерные',
- p:[['Котельная 12 МВт','Автоматизация трёх котлов и насосной группы, погодозависимое регулирование, удалённая диспетчеризация.'],['Насосная станция водоканала','Замена релейной схемы на ПЛК, частотные приводы, каскадное управление насосами, учёт расхода.'],['Линия розлива молока','Программа ПЛК для мойки CIP и розлива, рецептуры, журнал партий, отчёты для ОТК.']]},
-en:{name:'Ivan Petrov',nAbout:'About',nProjects:'Projects',nContacts:'Contact',status:'Available for new projects',h1:'Automation that works on site, not just on paper',lead:'Process control engineer. PLC, SCADA and dispatching turnkey: from the control cabinet to the operator desk.',cta:'Discuss a project',photo:'Your photo',lAbout:'01 · About',aboutH:'12 years in industrial automation',about1:'I run the whole project: specification, hardware selection, PLC programming, SCADA screens, commissioning and operator training.',about2:'Main industries: heating and water supply, pumping stations, food production.',f1:'years',f2:'sites',f3:'I/O max',lProjects:'02 · Projects',projH:'Selected work',lContacts:'03 · Contact',contH:'Have an automation task?',contP:'Describe your site and I will reply within a day with timing and an estimate.',cPhone:'Phone',cMail:'Email',sample:'All data on this page is sample',
- p:[['12 MW boiler house','Automation of three boilers and a pump group, weather-compensated control, remote dispatching.'],['Water utility pumping station','Relay logic replaced with a PLC, VFDs, cascade pump control, flow metering.'],['Milk bottling line','PLC program for CIP cleaning and filling, recipes, batch log, QA reports.']]},
-de:{name:'Ivan Petrov',nAbout:'Über mich',nProjects:'Projekte',nContacts:'Kontakt',status:'Offen für neue Projekte',h1:'Automatisierung, die vor Ort funktioniert, nicht nur im Projekt',lead:'Ingenieur für Prozessleittechnik. SPS, SCADA und Leitwarte schlüsselfertig: vom Schaltschrank bis zum Bedienpult.',cta:'Projekt besprechen',photo:'Ihr Foto',lAbout:'01 · Über mich',aboutH:'12 Jahre Industrieautomatisierung',about1:'Ich betreue das ganze Projekt: Lastenheft, Hardwareauswahl, SPS-Programmierung, SCADA-Bilder, Inbetriebnahme und Schulung.',about2:'Branchen: Wärme- und Wasserversorgung, Pumpstationen, Lebensmittelindustrie.',f1:'Jahre',f2:'Anlagen',f3:'Signale max',lProjects:'02 · Projekte',projH:'Referenzen',lContacts:'03 · Kontakt',contH:'Haben Sie eine Automatisierungsaufgabe?',contP:'Beschreiben Sie Ihre Anlage, ich antworte innerhalb eines Tages mit Termin und Kostenschätzung.',cPhone:'Telefon',cMail:'E-Mail',sample:'Alle Angaben auf dieser Seite sind Beispiele',
- p:[['Heizhaus 12 MW','Automatisierung von drei Kesseln und einer Pumpengruppe, witterungsgeführte Regelung, Fernüberwachung.'],['Pumpstation Wasserwerk','Relaissteuerung durch SPS ersetzt, Frequenzumrichter, Kaskadenregelung, Durchflussmessung.'],['Milchabfülllinie','SPS-Programm für CIP-Reinigung und Abfüllung, Rezepturen, Chargenprotokoll, QS-Berichte.']]}
-};
-const META=[['PRJ-01 · 2025',['S7-1500','WinCC','Modbus TCP']],['PRJ-02 · 2024',['ОВЕН ПЛК210','MasterSCADA']],['PRJ-03 · 2023',['CODESYS','OPC UA']]];
-const st='stroke="#c4cbd3" stroke-width="3" fill="none"';
-const PIC=[
- `<rect x="40" y="50" width="70" height="110" rx="8" ${st}/><rect x="130" y="50" width="70" height="110" rx="8" ${st}/><rect x="220" y="50" width="70" height="110" rx="8" ${st}/><path d="M60 130h30M150 130h30M240 130h30" stroke="#ffc233" stroke-width="6"/><path d="M75 160v20h200v-20M290 100h40" ${st}/><circle cx="345" cy="100" r="15" ${st}/><path d="M338 92l14 8-14 8z" fill="#3ddc84"/><text x="40" y="36" fill="#9aa3ae" font-size="14" font-family="IBM Plex Mono">K-1   K-2   K-3</text>`,
- `<path d="M20 110h70M130 110h60M230 110h60M330 110h50" ${st}/><circle cx="110" cy="110" r="20" ${st}/><circle cx="210" cy="110" r="20" ${st}/><circle cx="310" cy="110" r="20" ${st}/><path d="M101 99l20 11-20 11zM201 99l20 11-20 11z" fill="#3ddc84"/><path d="M301 99l20 11-20 11z" fill="#5b6470"/><rect x="146" y="40" width="118" height="28" rx="4" fill="#262a31" stroke="#ffc233"/><text x="158" y="59" fill="#ffc233" font-size="14" font-family="IBM Plex Mono">FT 412 м³/ч</text>`,
- `<path d="M20 60h360" ${st}/><g ${st}><rect x="60" y="80" width="34" height="80" rx="12"/><rect x="130" y="80" width="34" height="80" rx="12"/><rect x="200" y="80" width="34" height="80" rx="12"/><rect x="270" y="80" width="34" height="80" rx="12"/></g><rect x="273" y="118" width="28" height="39" rx="9" fill="#ffc233"/><rect x="203" y="135" width="28" height="22" rx="9" fill="#ffc233"/><path d="M20 175h360" stroke="#3ddc84" stroke-width="3" stroke-dasharray="10 8"/>`
-];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const render=l=>{
- document.querySelectorAll('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(v)e.textContent=v;});
- document.getElementById('plist').innerHTML=T[l].p.map((p,i)=>`<article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet">${PIC[i]}</svg></div><div class="txt"><span class="tag">${META[i][0]}</span><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p><ul class="tags">${META[i][1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
- document.documentElement.lang=l;
- document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
-};
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{render(b.dataset.l);try{localStorage.setItem('asutp-lang',b.dataset.l)}catch(e){}});
-let L='ru';try{L=localStorage.getItem('asutp-lang')||'ru'}catch(e){}
-render(T[L]?L:'ru');
-}
-</script>
 
 </body>
 </html>

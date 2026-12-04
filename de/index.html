@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Automatisierungsingenieur | SPS-Programmierung, SCADA &amp; Inbetriebnahme</title>
+<meta name="description" content="Prozessautomatisierung schlüsselfertig: SPS-Programmierung Siemens S7 (TIA Portal) und CODESYS, SCADA/HMI, Schaltschränke, Inbetriebnahme. 12 Jahre Erfahrung, 40+ Anlagen.">
+<link rel="canonical" href="https://landing-asutp.vercel.app/de/">
+<link rel="alternate" hreflang="ru" href="https://landing-asutp.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://landing-asutp.vercel.app/en/">
+<link rel="alternate" hreflang="de" href="https://landing-asutp.vercel.app/de/">
+<link rel="alternate" hreflang="x-default" href="https://landing-asutp.vercel.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://landing-asutp.vercel.app/de/">
+<meta property="og:title" content="Automatisierungsingenieur | SPS-Programmierung, SCADA &amp; Inbetriebnahme">
+<meta property="og:description" content="Prozessautomatisierung schlüsselfertig: SPS-Programmierung Siemens S7 (TIA Portal) und CODESYS, SCADA/HMI, Schaltschränke, Inbetriebnahme. 12 Jahre Erfahrung, 40+ Anlagen.">
+<meta property="og:image" content="https://landing-asutp.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1f24">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--g0:#1c1f24;--g1:#262a31;--g2:#323843;--ln:#3a414d;--tx:#e9ecef;--sub:#c4cbd3;--mut:#9aa3ae;--ok:#3ddc84;--warn:#ffc233;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--g0);color:var(--tx);font:17px/1.55 'IBM Plex Sans Condensed',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+.mono{font-family:'IBM Plex Mono',monospace}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--g0);z-index:30}
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(28,31,36,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--ln);padding:0 max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px))}
+.nav .in{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:18px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--ok)}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--sub);font-size:16px;padding:6px 0}
+.links a:hover{color:var(--tx)}
+.lang{display:flex;border:1px solid var(--ln);border-radius:6px;overflow:hidden}
+.lang a{font:500 13px 'IBM Plex Mono',monospace;color:var(--mut);text-decoration:none;padding:8px 10px;min-width:40px;text-align:center}
+.lang a:hover{color:var(--tx)}
+.lang a[aria-current=page]{background:var(--ok);color:#06210f}
+/* frame column */
+.frame{max-width:920px;margin:0 auto;border-left:1px solid var(--ln);border-right:1px solid var(--ln);position:relative}
+.outer{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.blk{padding:clamp(28px,5vw,56px) clamp(18px,4vw,44px);border-bottom:1px solid var(--ln);scroll-margin-top:70px}
+.lbl{font:500 13px 'IBM Plex Mono',monospace;color:var(--warn);margin-bottom:14px;display:block}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.08;margin-bottom:20px}
+/* hero */
+.hero{display:grid;gap:clamp(20px,3vw,36px);grid-template-columns:minmax(0,1fr)}
+.status{display:inline-flex;gap:8px;align-items:center;font:500 14px 'IBM Plex Mono',monospace;color:var(--ok);margin-bottom:18px}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+h1{font-size:clamp(36px,5.2vw,54px);line-height:1.04;letter-spacing:-.01em}
+.lead{color:var(--sub);font-size:18px;margin-top:18px}
+.btn{display:inline-block;margin-top:26px;padding:13px 22px;border-radius:6px;background:var(--ok);color:#06210f;font-weight:700;text-decoration:none}
+.photo{border:1.5px dashed #5b6470;border-radius:6px;background:var(--g1);min-height:320px;display:grid;place-items:center;text-align:center;color:var(--mut);position:relative;overflow:hidden}
+.photo svg{width:46%;max-width:180px;opacity:.5}
+.photo span{position:absolute;bottom:14px;left:0;right:0;font:500 13px 'IBM Plex Mono',monospace}
+@media(min-width:720px){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch}.hero>div:first-child{align-self:center}}
+/* about */
+.about{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.about p+p{margin-top:12px}
+.about p{color:var(--sub)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fact{background:var(--g1);border:1px solid var(--g2);border-radius:6px;padding:14px}
+.fact b{display:block;font:500 clamp(24px,3.4vw,32px)/1.1 'IBM Plex Mono',monospace;color:var(--warn)}
+.fact span{font-size:14px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.tags li{background:var(--g2);border-radius:4px;padding:5px 10px;font:500 13px 'IBM Plex Mono',monospace}
+@media(min-width:720px){.about{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+/* projects */
+.projects{display:grid;gap:20px}
+.prj{background:var(--g1);border:1px solid var(--g2);border-radius:6px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr)}
+.prj .pic{background:#20242a;border-bottom:1px solid var(--g2);aspect-ratio:16/9}
+.prj .pic svg{width:100%;height:100%;display:block}
+.prj .txt{padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.prj .tag{font:500 13px 'IBM Plex Mono',monospace;color:var(--warn)}
+.prj h3{font-size:23px;line-height:1.15}
+.prj p{color:var(--sub);font-size:16px}
+.prj .tags{margin-top:6px}
+@media(min-width:720px){.prj{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.prj .pic{aspect-ratio:auto;min-height:240px;border-bottom:0;border-right:1px solid var(--g2)}}
+/* contacts */
+.contacts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:8px}
+.ct{background:var(--g1);border:1px solid var(--g2);border-left:4px solid var(--ok);border-radius:4px;padding:14px 16px}
+.ct span{display:block;font-size:14px;color:var(--mut)}
+.ct p{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+.foot{padding:22px clamp(18px,4vw,44px);font-size:13px;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="in">
+  <a class="logo" href="#top"><i></i><span>Ivan Petrov</span></a>
+  <nav class="links">
+    <a href="#about">Über mich</a>
+    <a href="#projects">Projekte</a>
+    <a href="#contacts">Kontakt</a>
+  </nav>
+  <nav class="lang" aria-label="Sprache"><a href="/" hreflang="ru" lang="ru">RU</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de" aria-current="page">DE</a></nav>
+</div></header>
+
+<div class="outer"><main class="frame" id="top">
+
+  <section class="blk hero">
+    <div>
+      <p class="status"><i></i><span>Offen für neue Projekte</span></p>
+      <h1>Automatisierung, die vor Ort funktioniert, nicht nur im Projekt</h1>
+      <p class="lead">Ingenieur für Prozessleittechnik. SPS, SCADA und Leitwarte schlüsselfertig: vom Schaltschrank bis zum Bedienpult.</p>
+      <a class="btn" href="#contacts">Projekt besprechen</a>
+    </div>
+    <div class="photo" aria-label="Ihr Foto">
+      <svg viewBox="0 0 100 100" fill="none" stroke="#9aa3ae" stroke-width="3"><circle cx="50" cy="36" r="18"/><path d="M16 92c4-20 18-30 34-30s30 10 34 30"/></svg>
+      <span>Ihr Foto</span>
+    </div>
+  </section>
+
+  <section class="blk" id="about">
+    <span class="lbl">01 · Über mich</span>
+    <div class="about">
+      <div>
+        <h2>12 Jahre Industrieautomatisierung</h2>
+        <p>Ich betreue das ganze Projekt: Lastenheft, Hardwareauswahl, SPS-Programmierung, SCADA-Bilder, Inbetriebnahme und Schulung.</p>
+        <p>Branchen: Wärme- und Wasserversorgung, Pumpstationen, Lebensmittelindustrie.</p>
+      </div>
+      <div style="display:grid;gap:16px;align-content:start">
+        <div class="facts">
+          <div class="fact"><b>12</b><span>Jahre</span></div>
+          <div class="fact"><b>40+</b><span>Anlagen</span></div>
+          <div class="fact"><b>3500</b><span>Signale max</span></div>
+        </div>
+        <ul class="tags"><li>S7-1200/1500</li><li>TIA Portal</li><li>WinCC</li><li>CODESYS</li><li>OWEN</li><li>Modbus</li><li>Profinet</li><li>OPC UA</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="projects">
+    <span class="lbl">02 · Projekte</span>
+    <h2>Referenzen</h2>
+    <div class="projects">
+      <article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="40" y="50" width="70" height="110" rx="8" stroke="#c4cbd3" stroke-width="3" fill="none"/><rect x="130" y="50" width="70" height="110" rx="8" stroke="#c4cbd3" stroke-width="3" fill="none"/><rect x="220" y="50" width="70" height="110" rx="8" stroke="#c4cbd3" stroke-width="3" fill="none"/><path d="M60 130h30M150 130h30M240 130h30" stroke="#ffc233" stroke-width="6"/><path d="M75 160v20h200v-20M290 100h40" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="345" cy="100" r="15" stroke="#c4cbd3" stroke-width="3" fill="none"/><path d="M338 92l14 8-14 8z" fill="#3ddc84"/><text x="40" y="36" fill="#9aa3ae" font-size="14" font-family="IBM Plex Mono">K-1   K-2   K-3</text></svg></div><div class="txt"><span class="tag">PRJ-01 · 2025</span><h3>Heizhaus 12 MW</h3><p>Automatisierung von drei Kesseln und einer Pumpengruppe, witterungsgeführte Regelung, Fernüberwachung.</p><ul class="tags"><li>S7-1500</li><li>WinCC</li><li>Modbus TCP</li></ul></div></article>
+      <article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M20 110h70M130 110h60M230 110h60M330 110h50" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="110" cy="110" r="20" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="210" cy="110" r="20" stroke="#c4cbd3" stroke-width="3" fill="none"/><circle cx="310" cy="110" r="20" stroke="#c4cbd3" stroke-width="3" fill="none"/><path d="M101 99l20 11-20 11zM201 99l20 11-20 11z" fill="#3ddc84"/><path d="M301 99l20 11-20 11z" fill="#5b6470"/><rect x="146" y="40" width="118" height="28" rx="4" fill="#262a31" stroke="#ffc233"/><text x="158" y="59" fill="#ffc233" font-size="14" font-family="IBM Plex Mono">FT 412 m³/h</text></svg></div><div class="txt"><span class="tag">PRJ-02 · 2024</span><h3>Pumpstation Wasserwerk</h3><p>Relaissteuerung durch SPS ersetzt, Frequenzumrichter, Kaskadenregelung, Durchflussmessung.</p><ul class="tags"><li>OWEN PLC210</li><li>MasterSCADA</li></ul></div></article>
+      <article class="prj"><div class="pic"><svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M20 60h360" stroke="#c4cbd3" stroke-width="3" fill="none"/><g stroke="#c4cbd3" stroke-width="3" fill="none"><rect x="60" y="80" width="34" height="80" rx="12"/><rect x="130" y="80" width="34" height="80" rx="12"/><rect x="200" y="80" width="34" height="80" rx="12"/><rect x="270" y="80" width="34" height="80" rx="12"/></g><rect x="273" y="118" width="28" height="39" rx="9" fill="#ffc233"/><rect x="203" y="135" width="28" height="22" rx="9" fill="#ffc233"/><path d="M20 175h360" stroke="#3ddc84" stroke-width="3" stroke-dasharray="10 8"/></svg></div><div class="txt"><span class="tag">PRJ-03 · 2023</span><h3>Milchabfülllinie</h3><p>SPS-Programm für CIP-Reinigung und Abfüllung, Rezepturen, Chargenprotokoll, QS-Berichte.</p><ul class="tags"><li>CODESYS</li><li>OPC UA</li></ul></div></article>
+    </div>
+  </section>
+
+  <section class="blk" id="contacts">
+    <span class="lbl">03 · Kontakt</span>
+    <h2>Haben Sie eine Automatisierungsaufgabe?</h2>
+    <p style="color:var(--sub)">Beschreiben Sie Ihre Anlage, ich antworte innerhalb eines Tages mit Termin und Kostenschätzung.</p>
+    <div class="contacts">
+      <div class="ct"><span>Telefon</span><p>+7 900 000-00-00</p></div>
+      <div class="ct"><span>E-Mail</span><p>ivan.petrov@example.ru</p></div>
+      <div class="ct"><span>Telegram</span><p>@ivan_asutp</p></div>
+    </div>
+  </section>
+
+  <footer class="foot"><span>© 2026 <span>Ivan Petrov</span></span><span>Alle Angaben auf dieser Seite sind Beispiele</span></footer>
+</main></div>
+
+</body>
+</html>

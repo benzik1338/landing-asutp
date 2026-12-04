@@ -1,0 +1,185 @@
+{
+ "T": {
+  "ru": {
+   "name": "Иван Петров",
+   "nAbout": "Обо мне",
+   "nProjects": "Мои проекты",
+   "nContacts": "Контакты",
+   "status": "Открыт для новых проектов",
+   "h1": "Автоматизация, которая работает на объекте, а не только в проекте",
+   "lead": "Инженер АСУ ТП. ПЛК, SCADA и диспетчеризация под ключ: от шкафа управления до операторского пульта.",
+   "cta": "Обсудить задачу",
+   "photo": "Ваше фото",
+   "lAbout": "01 · Обо мне",
+   "aboutH": "12 лет в промышленной автоматизации",
+   "about1": "Веду проект целиком: техническое задание, подбор оборудования, программирование ПЛК, мнемосхемы SCADA, пусконаладка и обучение персонала.",
+   "about2": "Основные отрасли: тепло- и водоснабжение, насосные станции, пищевые производства.",
+   "f1": "лет опыта",
+   "f2": "объектов",
+   "f3": "сигналов max",
+   "lProjects": "02 · Мои проекты",
+   "projH": "Примеры работ",
+   "lContacts": "03 · Контакты",
+   "contH": "Есть задача по автоматизации?",
+   "contP": "Опишите объект, и я отвечу в течение дня со сроками и примерной стоимостью.",
+   "cPhone": "Телефон",
+   "cMail": "Почта",
+   "sample": "Все данные на странице примерные",
+   "p": [
+    [
+     "Котельная 12 МВт",
+     "Автоматизация трёх котлов и насосной группы, погодозависимое регулирование, удалённая диспетчеризация."
+    ],
+    [
+     "Насосная станция водоканала",
+     "Замена релейной схемы на ПЛК, частотные приводы, каскадное управление насосами, учёт расхода."
+    ],
+    [
+     "Линия розлива молока",
+     "Программа ПЛК для мойки CIP и розлива, рецептуры, журнал партий, отчёты для ОТК."
+    ]
+   ]
+  },
+  "en": {
+   "name": "Ivan Petrov",
+   "nAbout": "About",
+   "nProjects": "Projects",
+   "nContacts": "Contact",
+   "status": "Available for new projects",
+   "h1": "Automation that works on site, not just on paper",
+   "lead": "Process control engineer. PLC, SCADA and dispatching turnkey: from the control cabinet to the operator desk.",
+   "cta": "Discuss a project",
+   "photo": "Your photo",
+   "lAbout": "01 · About",
+   "aboutH": "12 years in industrial automation",
+   "about1": "I run the whole project: specification, hardware selection, PLC programming, SCADA screens, commissioning and operator training.",
+   "about2": "Main industries: heating and water supply, pumping stations, food production.",
+   "f1": "years",
+   "f2": "sites",
+   "f3": "I/O max",
+   "lProjects": "02 · Projects",
+   "projH": "Selected work",
+   "lContacts": "03 · Contact",
+   "contH": "Have an automation task?",
+   "contP": "Describe your site and I will reply within a day with timing and an estimate.",
+   "cPhone": "Phone",
+   "cMail": "Email",
+   "sample": "All data on this page is sample",
+   "p": [
+    [
+     "12 MW boiler house",
+     "Automation of three boilers and a pump group, weather-compensated control, remote dispatching."
+    ],
+    [
+     "Water utility pumping station",
+     "Relay logic replaced with a PLC, VFDs, cascade pump control, flow metering."
+    ],
+    [
+     "Milk bottling line",
+     "PLC program for CIP cleaning and filling, recipes, batch log, QA reports."
+    ]
+   ]
+  },
+  "de": {
+   "name": "Ivan Petrov",
+   "nAbout": "Über mich",
+   "nProjects": "Projekte",
+   "nContacts": "Kontakt",
+   "status": "Offen für neue Projekte",
+   "h1": "Automatisierung, die vor Ort funktioniert, nicht nur im Projekt",
+   "lead": "Ingenieur für Prozessleittechnik. SPS, SCADA und Leitwarte schlüsselfertig: vom Schaltschrank bis zum Bedienpult.",
+   "cta": "Projekt besprechen",
+   "photo": "Ihr Foto",
+   "lAbout": "01 · Über mich",
+   "aboutH": "12 Jahre Industrieautomatisierung",
+   "about1": "Ich betreue das ganze Projekt: Lastenheft, Hardwareauswahl, SPS-Programmierung, SCADA-Bilder, Inbetriebnahme und Schulung.",
+   "about2": "Branchen: Wärme- und Wasserversorgung, Pumpstationen, Lebensmittelindustrie.",
+   "f1": "Jahre",
+   "f2": "Anlagen",
+   "f3": "Signale max",
+   "lProjects": "02 · Projekte",
+   "projH": "Referenzen",
+   "lContacts": "03 · Kontakt",
+   "contH": "Haben Sie eine Automatisierungsaufgabe?",
+   "contP": "Beschreiben Sie Ihre Anlage, ich antworte innerhalb eines Tages mit Termin und Kostenschätzung.",
+   "cPhone": "Telefon",
+   "cMail": "E-Mail",
+   "sample": "Alle Angaben auf dieser Seite sind Beispiele",
+   "p": [
+    [
+     "Heizhaus 12 MW",
+     "Automatisierung von drei Kesseln und einer Pumpengruppe, witterungsgeführte Regelung, Fernüberwachung."
+    ],
+    [
+     "Pumpstation Wasserwerk",
+     "Relaissteuerung durch SPS ersetzt, Frequenzumrichter, Kaskadenregelung, Durchflussmessung."
+    ],
+    [
+     "Milchabfülllinie",
+     "SPS-Programm für CIP-Reinigung und Abfüllung, Rezepturen, Chargenprotokoll, QS-Berichte."
+    ]
+   ]
+  }
+ },
+ "META": [
+  [
+   "PRJ-01 · 2025",
+   [
+    "S7-1500",
+    "WinCC",
+    "Modbus TCP"
+   ]
+  ],
+  [
+   "PRJ-02 · 2024",
+   [
+    "ОВЕН ПЛК210",
+    "MasterSCADA"
+   ]
+  ],
+  [
+   "PRJ-03 · 2023",
+   [
+    "CODESYS",
+    "OPC UA"
+   ]
+  ]
+ ],
+ "PIC": [
+  "<rect x=\"40\" y=\"50\" width=\"70\" height=\"110\" rx=\"8\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><rect x=\"130\" y=\"50\" width=\"70\" height=\"110\" rx=\"8\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><rect x=\"220\" y=\"50\" width=\"70\" height=\"110\" rx=\"8\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><path d=\"M60 130h30M150 130h30M240 130h30\" stroke=\"#ffc233\" stroke-width=\"6\"/><path d=\"M75 160v20h200v-20M290 100h40\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"345\" cy=\"100\" r=\"15\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><path d=\"M338 92l14 8-14 8z\" fill=\"#3ddc84\"/><text x=\"40\" y=\"36\" fill=\"#9aa3ae\" font-size=\"14\" font-family=\"IBM Plex Mono\">K-1   K-2   K-3</text>",
+  "<path d=\"M20 110h70M130 110h60M230 110h60M330 110h50\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"110\" cy=\"110\" r=\"20\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"210\" cy=\"110\" r=\"20\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"310\" cy=\"110\" r=\"20\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><path d=\"M101 99l20 11-20 11zM201 99l20 11-20 11z\" fill=\"#3ddc84\"/><path d=\"M301 99l20 11-20 11z\" fill=\"#5b6470\"/><rect x=\"146\" y=\"40\" width=\"118\" height=\"28\" rx=\"4\" fill=\"#262a31\" stroke=\"#ffc233\"/><text x=\"158\" y=\"59\" fill=\"#ffc233\" font-size=\"14\" font-family=\"IBM Plex Mono\">FT 412 м³/ч</text>",
+  "<path d=\"M20 60h360\" stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"/><g stroke=\"#c4cbd3\" stroke-width=\"3\" fill=\"none\"><rect x=\"60\" y=\"80\" width=\"34\" height=\"80\" rx=\"12\"/><rect x=\"130\" y=\"80\" width=\"34\" height=\"80\" rx=\"12\"/><rect x=\"200\" y=\"80\" width=\"34\" height=\"80\" rx=\"12\"/><rect x=\"270\" y=\"80\" width=\"34\" height=\"80\" rx=\"12\"/></g><rect x=\"273\" y=\"118\" width=\"28\" height=\"39\" rx=\"9\" fill=\"#ffc233\"/><rect x=\"203\" y=\"135\" width=\"28\" height=\"22\" rx=\"9\" fill=\"#ffc233\"/><path d=\"M20 175h360\" stroke=\"#3ddc84\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/>"
+ ],
+ "seo": {
+  "ru": {
+   "path": "/",
+   "locale": "ru_RU",
+   "title": "Инженер АСУ ТП: ПЛК, SCADA, диспетчеризация под ключ",
+   "desc": "Автоматизация технологических процессов под ключ: программирование ПЛК Siemens и ОВЕН, SCADA, шкафы управления, пусконаладка. 12 лет опыта, 40+ объектов.",
+   "langLabel": "Язык"
+  },
+  "en": {
+   "path": "/en/",
+   "locale": "en_US",
+   "title": "Industrial Automation Engineer | PLC, SCADA & Commissioning",
+   "desc": "Turnkey process automation: Siemens S7 and CODESYS PLC programming, SCADA/HMI, control cabinets and commissioning. 12 years of experience, 40+ sites.",
+   "langLabel": "Language"
+  },
+  "de": {
+   "path": "/de/",
+   "locale": "de_DE",
+   "title": "Automatisierungsingenieur | SPS-Programmierung, SCADA & Inbetriebnahme",
+   "desc": "Prozessautomatisierung schlüsselfertig: SPS-Programmierung Siemens S7 (TIA Portal) und CODESYS, SCADA/HMI, Schaltschränke, Inbetriebnahme. 12 Jahre Erfahrung, 40+ Anlagen.",
+   "langLabel": "Sprache"
+  }
+ },
+ "site": {
+  "base": "https://landing-asutp.vercel.app",
+  "xdefault": "en",
+  "order": [
+   "ru",
+   "en",
+   "de"
+  ]
+ }
+}
